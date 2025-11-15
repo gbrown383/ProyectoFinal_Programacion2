@@ -1,0 +1,24 @@
+<project name="BibliotecaFavoritos" default="run" basedir=".">
+    <property name="src" location="src"/>
+    <property name="build" location="build"/>
+    <property name="dist" location="dist"/>
+
+    <target name="clean">
+        <delete dir="${build}"/>
+        <delete dir="${dist}"/>
+    </target>
+
+    <target name="compile">
+        <mkdir dir="${build}/classes"/>
+        <javac srcdir="${src}" destdir="${build}/classes" includeantruntime="false"/>
+    </target>
+
+    <target name="run" depends="compile">
+        <java fork="true" classname="UI.frmLibros">
+            <classpath>
+                <pathelement path="${build}/classes"/>
+                <fileset dir="lib" includes="**/*.jar"/>
+            </classpath>
+        </java>
+    </target>
+</project>

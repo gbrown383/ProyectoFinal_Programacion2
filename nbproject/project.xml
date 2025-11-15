@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://www.netbeans.org/ns/project/1">
+<project>
     <type>org.netbeans.modules.java.j2seproject</type>
     <configuration>
-        <data xmlns="http://www.netbeans.org/ns/j2se-project/3">
-            <name>ProyectoFinal_Programacion2</name>
+        <data xmlns="http://www.netbeans.org/ns/project/1">
+            <name>BibliotecaFavoritos</name>
             <source-roots>
-                <root id="src.dir"/>
+                <root id="src.dir">src</root>
             </source-roots>
-            <test-roots>
-                <root id="test.src.dir"/>
-            </test-roots>
+            <test-roots/>
+            <private>
+                <data xmlns="http://www.netbeans.org/ns/project/1">
+                    <property name="javac.source" value="1.8"/>
+                    <property name="javac.target" value="1.8"/>
+                </data>
+            </private>
         </data>
     </configuration>
 </project>
